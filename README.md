@@ -1,3 +1,5 @@
+
+
 # VXLauncher — Rust Edition Minecraft Launcher
 
 [![Release](https://img.shields.io/github/v/release/VishvaGIT-hub/VXLauncher?color=purple&label=Release)](https://github.com/VishvaGIT-hub/VXLauncher/releases)
@@ -15,6 +17,10 @@ A fast, Rust-powered **Minecraft: Java Edition 26.3** launcher designed for spee
 - 🔧 **Mods, Shaders & Packs:** Built-in browser for mods, resource packs, shaders, and isolated instances in one place.
 - 🌐 **Servers & Friends:** Host dedicated servers or play with friends using invite codes with no port forwarding required.
 - 🛡️ **Clean & Ad-Free:** Zero ads, no spyware, and no external runtime dependencies needed.
+
+## Tutorial
+
+🎬 **[Watch the VXLauncher Setup & Gameplay Tutorial (Google Drive)](https://drive.google.com/file/d/1wc3gE50GK2pHbGkrMM0FZ2UNccRBk9lX/view?usp=sharing)**
 
 ## Quick Start
 
