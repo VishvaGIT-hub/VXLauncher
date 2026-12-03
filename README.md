@@ -41,30 +41,13 @@ A fast, lightweight, Rust-powered Minecraft launcher built for speed, offline pl
 
 ---
 
-## Build from Source
+## File Locations (Windows)
 
-On Windows (PowerShell):
-
-```powershell
-powershell -ExecutionPolicy Bypass -File build.ps1
-```
-
-Or build the launcher crate directly with Cargo:
-
-```sh
-cd launcher
-cargo build --release --locked
-```
-
----
-
-## Repository Structure
-
-- `launcher/` — GPUI-based VXLauncher desktop application, offline account/skin/cape manager, mod/version/Java downloaders, and CLI.
-- `crates/` — Rust Edition client, world, protocol, cosmetics, mods, shaders, theme, and helper crates.
-- `packaging/` — Windows Inno Setup installer (`setup.iss`), application icons, and desktop metadata.
-- `WEB/` — Public landing page assets.
-- `build.ps1` — Windows build script.
+- **Minecraft game files (versions, libraries, assets):** `%APPDATA%\vxlauncher\minecraft`
+  - For **Rust Edition (26.3)**, if `%APPDATA%\.minecraft` already exists and has 26.3, VXLauncher uses it directly (and repairs any missing files); otherwise it downloads into `%APPDATA%\vxlauncher\minecraft`.
+  - For **Java Edition** instances (any version), files are downloaded and stored in `%APPDATA%\vxlauncher\minecraft`.
+- **Launcher data, instances, skins & capes:** `%APPDATA%\vxlauncher`
+- **Rust Edition worlds, settings & mods:** `%APPDATA%\vxlauncher-game`
 
 ---
 
