@@ -32,7 +32,7 @@ Play offline or online, auto-install missing game files on Play, customize 3D sk
 
 | Platform | Installer / Package | Architecture & Requirements |
 | :--- | :--- | :--- |
-| **Windows PC** | [`VXLauncher-Setup.exe`](https://github.com/VishvaGIT-hub/VXLauncher/releases) | Windows 10 / 11 (64-bit), modern GPU driver |
+| **Windows PC** | [`VXLauncher-Setup-v1.1.5.exe`](https://github.com/VishvaGIT-hub/VXLauncher/releases) | Windows 10 / 11 (64-bit), modern GPU driver |
 | **Android** | [`VXLauncher-Android-v1.1.5.apk`](https://github.com/VishvaGIT-hub/VXLauncher/releases) | Android 8.0+ (`arm64-v8a`), Vulkan 1.1 or OpenGL ES |
 
 > [!TIP]
@@ -81,7 +81,7 @@ Watch the full setup & gameplay walkthrough on Google Drive:
 ## 🚀 Installation
 
 ### Windows PC
-1. Download **`VXLauncher-Setup.exe`** from the [Releases](https://github.com/VishvaGIT-hub/VXLauncher/releases) page.
+1. Download **`VXLauncher-Setup-v1.1.5.exe`** from the [Releases](https://github.com/VishvaGIT-hub/VXLauncher/releases) page.
 2. Run the installer — installs cleanly per-user to `%LOCALAPPDATA%\Programs\VXLauncher` with Start Menu and Desktop shortcuts *(no administrator rights required)*.
 3. Open **VXLauncher**, choose **Rust Edition** or any **Java Edition** version, customize your skin & cape in **Wardrobe** *(optional)*, and press **Play**.
 4. Missing game files are downloaded and verified automatically.
